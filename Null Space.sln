@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36429.23 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MonogameContentWizard", "MonogameContentWizard\MonogameContentWizard.csproj", "{32CDA93E-0B46-43EB-A8CA-6FD7D28D7AC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NullSpace", "NullSpace\NullSpace.csproj", "{7C8C235E-440B-E87D-BC2A-642E4F7DD8BA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{32CDA93E-0B46-43EB-A8CA-6FD7D28D7AC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{32CDA93E-0B46-43EB-A8CA-6FD7D28D7AC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{32CDA93E-0B46-43EB-A8CA-6FD7D28D7AC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{32CDA93E-0B46-43EB-A8CA-6FD7D28D7AC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C8C235E-440B-E87D-BC2A-642E4F7DD8BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C8C235E-440B-E87D-BC2A-642E4F7DD8BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C8C235E-440B-E87D-BC2A-642E4F7DD8BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C8C235E-440B-E87D-BC2A-642E4F7DD8BA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7CB5DF85-90E5-4B7D-A50F-D10F1D1FA41C}
+	EndGlobalSection
+EndGlobal
